@@ -13,7 +13,7 @@ Pantry are excluded, because they are not present in the artifact.
 |---|---|---|
 | [kingfisher](https://github.com/onevcat/Kingfisher) | 8.11.0 | MIT (MIT) |
 | [lottie-ios](https://github.com/airbnb/lottie-ios) | 4.6.1 | Apache License 2.0 (Apache-2.0) |
-| [windowkit](https://github.com/divadretlaw/WindowKit) | 2.6.1 | MIT (MIT) |
+| [windowkit](https://github.com/divadretlaw/WindowKit) | 3.0.2 | MIT (MIT) |
 | [windowreader](https://github.com/divadretlaw/WindowReader) | 3.1.0 | MIT (MIT) |
 | [windowscenereader](https://github.com/divadretlaw/WindowSceneReader) | 3.3.0 | MIT (MIT) |
 

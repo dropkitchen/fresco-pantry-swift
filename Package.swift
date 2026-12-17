@@ -17,8 +17,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "Pantry",
-      url: "https://github.com/dropkitchen/fresco-pantry-swift/releases/download/v3.1.1/Pantry.xcframework.zip",
-      checksum: "699346f497d0db1451cca77435e2647006e9da09aa1525b7d5ff9fcd4077a7b5"
+      url: "https://github.com/dropkitchen/fresco-pantry-swift/releases/download/v3.2.0/Pantry.xcframework.zip",
+      checksum: "8c28e4cdd61499fc6a45bee89e61ee26cca0866fd689812088ba5fabcf1dc7bb"
     )
   ]
 )
