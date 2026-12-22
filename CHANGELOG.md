@@ -300,3 +300,15 @@ behind a published tag breaks every consumer already pinned to it. Superseding i
 | Built with | Xcode 27.2 |
 | Signed by | Apple Distribution: Adaptics Limited (RH9GNXSHK5) |
 | Kingfisher | 8.11.0 |
+
+## v3.2.2 — 2026-12-22
+
+| | |
+|---|---|
+| Checksum | `ca5a76ad62ae6f7640a731a5ddd6aed217341dc4186028fa821e11fabc749a83` |
+| Zipped |  36M |
+| Device slice |  41M |
+| Simulator slice |  76M |
+| Built with | Xcode 27.2 |
+| Signed by | Apple Distribution: Adaptics Limited (RH9GNXSHK5) |
+| Kingfisher | 8.11.0 |
